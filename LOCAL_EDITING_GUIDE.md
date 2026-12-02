@@ -162,7 +162,7 @@ Use browser-compatible MP4, such as H.264 video and AAC audio. Controls, inline 
 
 Replace assets using the same names, or update their paths. The manuscript is `paper.pdf`; the cover is its first page. Replacing a PDF does not regenerate `cover.webp` automatically.
 
-Sources: `main20260227.pdf` and `figs` under `F:\research-article\2025\latex-TWC`. Deployment uses project copies. Ablation percentages come from manuscript Table II relative to CNN; negative LPIPS changes mean reduced perceptual distance. Status is Under Review, without an invented DOI.
+Sources: `main20260227.pdf` and `figs` under `F:\research-article\2025\latex-TWC`. Deployment uses project copies. Ablation percentages come from manuscript Table II relative to CNN; negative LPIPS changes mean reduced perceptual distance. Status is Accepted.
 
 ## 9. FPPA / ICASSP 2027
 

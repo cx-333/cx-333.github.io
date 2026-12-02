@@ -4,7 +4,7 @@ export const paper = {
   title: "Semantic Space Reorganization for Robust Digital Video Semantic Communication",
   authors: ["Xin Chen", "Shuai Ma", "Youlong Wu", "Zhongqiang Zhang", "Bo Ren", "Biao Hou", "Guangming Shi"],
   affiliations: ["Xidian University", "Peng Cheng Laboratory", "ShanghaiTech University"],
-  status: "Under Review",
+  status: "Accepted",
   venue: "IEEE Transactions on Wireless Communications",
   year: "2026",
   code: "https://github.com/cx-333/rrsq_dvsc",

@@ -66,7 +66,7 @@ const resumeData = {
         "Semantic Space Reorganization for Robust Digital Video Semantic Communication",
       venue: "IEEE Transactions on Wireless Communications (TWC)",
       year: "2026",
-      status: "Under Review",
+      status: "Accepted",
       tags: ["Semantic Communication", "Video Coding", "Robust"],
       description:
         "Improves robustness in digital video semantic communication through semantic-aware clustering and codebook index reordering, with cross-window attention in SGR to enhance temporal semantic consistency.",
